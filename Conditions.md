@@ -1,3 +1,4 @@
+# Conditions
 ```yaml
 type: MMOCORE_CLASS
 class: 'warrior'
