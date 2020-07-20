@@ -1,17 +1,35 @@
-# Conditions
+## Class
 ```yaml
 type: MMOCORE_CLASS
 class: 'warrior'
-operation: 'EQUALS' #possible values : EQUALS, DIFFERENT
+operation: 'EQUALS'
 ```
+`class` string that is compared to the name of player class
+
+`operation` performed operation, possible values: EQUALS, DIFFERENT
+
+
+## Main class level
 ```yaml
 type: MMOCORE_MAIN_LEVEL
-operation: 'AT_LEAST' #possible values : EQUALS, DIFFERENT, AT_LEAST, LESS_THAN
+operation: 'AT_LEAST'
 value: '1'
 ```
+
+`value` value that is compared to player main class level, integer between 0 and 2147483647
+
+`operation` performed operation, possible values: EQUALS, DIFFERENT, AT_LEAST, LESS_THAN
+
+## Profession level
 ```yaml
 type: MMOCORE_PROFESSION_LEVEL
 profession: 'mining'
-operation: 'AT_LEAST' #possible values : EQUALS, DIFFERENT, AT_LEAST, LESS_THAN
+operation: 'AT_LEAST'
 value: '1'
 ```
+
+`profession` id of profession which level is compared(filename without .yml)
+
+`value` value that is compared to player profession level, integer between 0 and 2147483647
+
+`operation` performed operation, possible values: EQUALS, DIFFERENT, AT_LEAST, LESS_THAN
