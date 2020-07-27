@@ -3,4 +3,4 @@
 1. Put the downloaded jar into your plugins folder
 1. Restart server
 
-> QCMMOCoreIntegration does no provide any configuration options so it does not create directory with config.yml
+> QCMMOCoreIntegration does automatically check for new version on server start. You can disable it in config.yml
