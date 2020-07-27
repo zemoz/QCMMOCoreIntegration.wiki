@@ -1,3 +1,17 @@
+## Attribute
+```yaml
+type: MMOCORE_ATTRIBUTE
+attribute: 'strength'
+operation: 'AT_LEAST'
+value: '1'
+```
+
+`attribute` id of attribute is compared(defined in MMOCore/attributes.yml)
+
+`value` value that is compared to attribute vaule , integer between 0 and 2147483647
+
+`operation` performed operation, possible values: EQUALS, DIFFERENT, AT_LEAST, LESS_THAN
+
 ## Class
 ```yaml
 type: MMOCORE_CLASS
