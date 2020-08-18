@@ -18,7 +18,7 @@ type: MMOCORE_CLASS
 class: 'warrior'
 operation: 'EQUALS'
 ```
-`class` string that is compared to the name of player class
+`class` id of class(filename without .yml) that is compared to player class using operation
 
 `operation` performed operation, possible values: EQUALS, DIFFERENT
 
